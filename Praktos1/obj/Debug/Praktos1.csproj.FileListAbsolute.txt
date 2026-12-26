@@ -1,0 +1,7 @@
+C:\Users\Andre\source\repos\Praktos1\Praktos1\bin\Debug\Praktos1.exe.config
+C:\Users\Andre\source\repos\Praktos1\Praktos1\bin\Debug\Praktos1.exe
+C:\Users\Andre\source\repos\Praktos1\Praktos1\bin\Debug\Praktos1.pdb
+C:\Users\Andre\source\repos\Praktos1\Praktos1\obj\Debug\Praktos1.csproj.AssemblyReference.cache
+C:\Users\Andre\source\repos\Praktos1\Praktos1\obj\Debug\Praktos1.csproj.CoreCompileInputs.cache
+C:\Users\Andre\source\repos\Praktos1\Praktos1\obj\Debug\Praktos1.exe
+C:\Users\Andre\source\repos\Praktos1\Praktos1\obj\Debug\Praktos1.pdb
